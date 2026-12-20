@@ -1,0 +1,399 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ulang tahun Dani ke-5</title>
+<meta name="claude:search" content="Undangan ulang tahun anak laki-laki bertema luar angkasa dalam bahasa Indonesia. Ada foto anak di dalam awan putih, alien, planet, roket dan UFO yang bergerak pelan, hitung mundur, jadwal acara, dan konfirmasi hadir lewat WhatsApp. Mirip undangan digital pesta anak.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap">
+<style>
+/* Tata letak: poster tegak ala undangan cetak. Awan putih berisi foto di tengah, ilustrasi antariksa di pinggir, lalu kartu-kartu rincian di bawahnya.
+   Tampilan sengaja satu tema (malam antariksa), jadi semua warna ditetapkan eksplisit. */
+:root {
+  --bg: #243457;
+  --bg-deep: #1b2848;
+  --card: #f3f7ff;
+  --ink: #2b4468;
+  --muted: #566b91;
+  --line: #d3def2;
+  --text: #f3f7ff;
+  --text-soft: #c3cfec;
+  --orange: #ff7a3d;
+  --yellow: #ffc93c;
+  --mint: #5fd4a8;
+  --lilac: #b9a6ff;
+  --dark: #1b2848;
+  --font-display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1.5px 1.5px at 30px 40px, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1px 1px at 150px 90px, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(2px 2px at 210px 200px, rgba(255,226,140,.7), transparent 60%),
+    radial-gradient(1px 1px at 90px 170px, rgba(255,255,255,.5), transparent 60%);
+  background-size: 260px 260px, 190px 190px, 310px 310px, 140px 140px;
+  color: var(--text); font-family: var(--font-body); font-size: 17px; line-height: 1.55;
+}
+.wrap {
+  max-width: 600px; margin: 0 auto;
+  padding-left: max(18px, env(safe-area-inset-left, 0px));
+  padding-right: max(18px, env(safe-area-inset-right, 0px));
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.7rem, 6vw, 2.2rem); line-height: 1.1; margin: 0; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+/* ---------- Poster ---------- */
+.hero { overflow: hidden; }
+.poster { --pb: clamp(90px, 23vw, 140px); position: relative; padding-top: 34px; padding-bottom: var(--pb); }
+.blob { position: relative; width: 92%; margin: 0 auto; z-index: 1; }
+.blob-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.blob-body { position: relative; text-align: center; color: var(--ink); padding: 46px 9% 74px; }
+.invite { margin: 0 auto; max-width: 10.5em; font-size: 1.02rem; font-weight: 700; line-height: 1.35; }
+.arc { display: block; width: 100%; margin: 12px 0 -3%; overflow: visible; animation: pop .7s .1s cubic-bezier(.3,1.6,.5,1) both; }
+.smile { margin: -4% 0 0; animation-delay: .5s; }
+.arc text { font-family: var(--font-display); font-weight: 800; letter-spacing: .02em; fill: var(--ink); }
+.arc .hot { fill: var(--orange); }
+.photo { position: relative; width: 72%; aspect-ratio: 1.1 / 1; margin: 12px auto 12px; animation: pop .8s .3s cubic-bezier(.3,1.5,.5,1) both; cursor: pointer; }
+.photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; border: 5px solid #fff; box-shadow: 0 6px 18px rgba(43,68,104,.25); }
+.orbit { position: absolute; inset: -11px; border-radius: 50%; border: 3px dashed var(--orange); animation: spin 36s linear infinite; pointer-events: none; }
+.orbit i { position: absolute; top: -9px; left: 50%; width: 15px; height: 15px; margin-left: -7px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 3px var(--card); }
+.date { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 6.5vw, 2rem); margin: 8px 0 0; letter-spacing: .02em; }
+.info { display: grid; grid-template-columns: auto 1px 1fr; gap: 16px; align-items: center; margin: 16px auto 0; max-width: 17em; text-align: left; font-weight: 700; line-height: 1.3; }
+.info .bar { background: var(--ink); align-self: stretch; }
+.info small { display: block; font-weight: 400; color: var(--muted); font-size: .9rem; margin-top: 2px; }
+
+/* ---------- Ilustrasi ---------- */
+.deco { position: absolute; z-index: 2; animation: bob 5s ease-in-out infinite; }
+.deco svg { display: block; width: 100%; height: auto; overflow: visible; cursor: pointer; }
+.art.hop { animation: hop .65s ease; }
+.d-alien { left: 1%; top: 5%; width: 24%; --r: -6deg; animation-duration: 5.2s; }
+.d-rocket { right: 1%; top: 3%; width: 18%; --r: 28deg; animation-duration: 6s; animation-delay: -1s; }
+.d-planet { left: 0; top: 46%; width: 24%; --r: 0deg; animation-duration: 7s; animation-delay: -2s; }
+.d-astro { right: 1%; top: 44%; width: 21%; --r: 10deg; animation-duration: 6.4s; animation-delay: -3s; }
+.d-green { left: 3%; top: calc(100% - var(--pb) - 30px); width: 31%; --r: 0deg; animation-duration: 4.6s; animation-delay: -1.4s; }
+.d-ufo { right: 0; top: calc(100% - var(--pb) - 34px); width: 38%; --r: -4deg; animation-duration: 5.6s; animation-delay: -.6s; }
+.flame { transform-box: fill-box; transform-origin: 50% 0; animation: flick .25s ease-in-out infinite alternate; }
+.beam { animation: beam 2.4s ease-in-out infinite; }
+.star { position: absolute; background: #fff; clip-path: polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%); animation: twinkle 3s ease-in-out infinite; z-index: 0; }
+.comet { position: absolute; top: 6%; left: -8%; width: 110px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, transparent, #fff); transform: rotate(28deg); opacity: 0; animation: comet 9s linear infinite 1.5s; z-index: 0; }
+.bit { position: fixed; z-index: 60; width: 10px; height: 10px; pointer-events: none; clip-path: polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%); }
+
+@keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.7); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes bob { 0%,100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-10px) rotate(calc(var(--r, 0deg) + 3deg)); } }
+@keyframes hop { 0%,100% { transform: none; } 40% { transform: translateY(-24px) rotate(-6deg); } 70% { transform: scale(1.07,.93); } }
+@keyframes flick { from { transform: scaleY(.75); } to { transform: scaleY(1.25); } }
+@keyframes beam { 0%,100% { opacity: .16; } 50% { opacity: .38; } }
+@keyframes twinkle { 0%,100% { opacity: .3; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.1); } }
+@keyframes comet { 0% { transform: translate(0,0) rotate(28deg); opacity: 0; } 4% { opacity: 1; } 26% { transform: translate(520px,245px) rotate(28deg); opacity: 0; } 100% { transform: translate(520px,245px) rotate(28deg); opacity: 0; } }
+
+/* ---------- Bagian bawah ---------- */
+.block { padding-block: 40px 4px; }
+.kicker { color: var(--yellow); font-weight: 800; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
+.block h2 { margin-top: 6px; }
+.timer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 18px; }
+.tbox { border-radius: 22px; padding: 12px 4px 10px; text-align: center; color: var(--dark); }
+.tbox b { display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.8rem, 9vw, 2.6rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.tbox span { font-size: 13px; font-weight: 800; }
+.t1 { background: var(--orange); } .t2 { background: var(--yellow); } .t3 { background: var(--mint); } .t4 { background: var(--lilac); }
+.cards { display: grid; gap: 12px; margin-top: 18px; }
+.card { background: var(--card); color: var(--ink); border-radius: 26px; padding: 18px 20px; min-width: 0; }
+.card .lab { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.card strong { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; line-height: 1.2; margin-top: 2px; }
+.card p { margin: 4px 0 0; color: var(--muted); }
+.maplink { display: inline-block; margin-top: 8px; font-weight: 800; color: var(--ink); text-underline-offset: 3px; }
+.plan { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 0; }
+.plan li { display: grid; grid-template-columns: 4.6rem 1fr; gap: 14px; position: relative; padding-bottom: 20px; }
+.plan li::before { content: ""; position: absolute; left: 4.6rem; top: 8px; bottom: -8px; border-left: 3px dashed var(--text-soft); margin-left: 6px; opacity: .6; }
+.plan li:last-child::before { display: none; }
+.plan time { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; color: var(--yellow); line-height: 1.5; }
+.plan div { padding-left: 22px; position: relative; min-width: 0; }
+.plan div::before { content: ""; position: absolute; left: -4px; top: 9px; width: 14px; height: 14px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px var(--bg); }
+.plan strong { display: block; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.5; }
+.plan span { color: var(--text-soft); }
+form { background: var(--card); color: var(--ink); border-radius: 30px; padding: 22px; display: grid; gap: 16px; margin-top: 18px; }
+.field { display: grid; gap: 6px; min-width: 0; }
+label { font-weight: 800; font-size: 15px; }
+input, select { font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 12px 14px; width: 100%; min-width: 0; }
+input:focus, select:focus { border-color: var(--orange); outline-color: var(--orange); }
+.btn { display: block; text-align: center; text-decoration: none; font: inherit; font-weight: 800; font-size: 1.05rem; padding: 15px 22px; border: 0; border-radius: 999px; background: var(--orange); color: var(--dark); cursor: pointer; }
+.btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.hint { margin: 0; color: var(--muted); font-size: 15px; }
+.copy { background: none; border: 0; padding: 0; font: inherit; font-weight: 800; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.lead { margin: 10px 0 0; color: var(--text-soft); }
+footer { padding-block: 44px 40px; text-align: center; color: var(--text-soft); font-size: 15px; }
+footer b { display: block; color: var(--text); font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media (prefers-reduced-motion: no-preference) { .btn { transition: transform .15s; } .btn:hover { transform: translateY(-2px) scale(1.02); } }
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="poster">
+      <span class="comet" aria-hidden="true"></span>
+
+      <div class="blob">
+        <svg class="blob-bg" viewBox="0 0 400 560" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#f3f7ff" d="M100,24 C150,4 250,4 300,24 C362,46 376,96 362,138 C352,166 372,196 382,244 C394,292 374,340 352,372 C334,398 358,424 366,462 C376,514 320,548 240,550 C170,552 84,548 48,510 C20,478 40,438 56,408 C60,382 22,350 16,300 C8,248 30,214 46,184 C60,158 30,126 38,92 C44,60 70,36 100,24 Z"/>
+        </svg>
+        <div class="blob-body">
+          <h1 class="sr-only">Ulang tahun Dani ke-5</h1>
+          <p class="invite">Teman-teman, datang ya ke pesta</p>
+          <svg class="arc" viewBox="0 10 400 100" aria-hidden="true">
+            <defs><path id="p-atas" d="M0 100 A520 520 0 0 1 400 100"/></defs>
+            <text font-size="43" text-anchor="middle"><textPath href="#p-atas" startOffset="50%">ULANG TAHUN</textPath></text>
+          </svg>
+          <div class="photo" id="photo">
+            <div class="orbit" aria-hidden="true"><i></i></div>
+            <img alt="Foto Dani" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 270'%3E%3Crect width='300' height='270' fill='%23b8d4f0'/%3E%3Ccircle cx='150' cy='108' r='48' fill='%23f2c7a5'/%3E%3Cpath d='M100 100c0-42 30-56 50-56s50 14 50 56c-12-18-30-26-50-26s-38 8-50 26z' fill='%235a3a22'/%3E%3Cpath d='M58 270c4-62 38-96 92-96s88 34 92 96z' fill='%236b86c9'/%3E%3Ctext x='150' y='252' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23fff'%3EGanti dengan foto%3C/text%3E%3C/svg%3E">
+          </div>
+          <svg class="arc smile" viewBox="0 -20 400 90" aria-hidden="true">
+            <defs><path id="p-bawah" d="M0 14 A520 520 0 0 0 400 14"/></defs>
+            <text font-size="52" text-anchor="middle"><textPath href="#p-bawah" startOffset="50%">DANI <tspan class="hot">KE-5</tspan></textPath></text>
+          </svg>
+          <p class="date">9 Januari 2027</p>
+          <div class="info">
+            <div>Jam 10<br>Pagi</div>
+            <div class="bar"></div>
+            <div>Kedai Taman Sari<small>Jl. Contoh No. 12, Sumedang</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alien bermata satu -->
+      <div class="deco d-alien" aria-hidden="true">
+        <svg class="art" viewBox="0 0 100 110">
+          <path d="M50 10 L50 28" stroke="#7a5cff" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="8" r="6" fill="#ffc93c"/>
+          <path d="M16 94 C6 60 20 28 50 28 C80 28 94 60 84 94 C72 104 28 104 16 94Z" fill="#b9a6ff"/>
+          <circle cx="50" cy="60" r="21" fill="#fff"/><circle cx="53" cy="62" r="10.5" fill="#1b2a4e"/><circle cx="57" cy="58" r="3.6" fill="#fff"/>
+          <path d="M40 88 Q50 97 60 88" stroke="#4b3aa8" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <circle cx="24" cy="76" r="4.5" fill="#9a86f0"/><circle cx="78" cy="72" r="5.5" fill="#9a86f0"/>
+        </svg>
+      </div>
+      <!-- Roket -->
+      <div class="deco d-rocket" aria-hidden="true">
+        <svg class="art" viewBox="0 0 80 150">
+          <path class="flame" d="M30 102 Q40 146 50 102Z" fill="#ffc93c"/>
+          <path d="M22 80 L4 110 L24 102Z" fill="#ff7a3d"/><path d="M58 80 L76 110 L56 102Z" fill="#ff7a3d"/>
+          <path d="M40 4 C62 30 64 70 58 104 L22 104 C16 70 18 30 40 4Z" fill="#f3f7ff"/>
+          <path d="M40 4 C48 14 53 22 55 32 L25 32 C27 22 32 14 40 4Z" fill="#ff7a3d"/>
+          <circle cx="40" cy="58" r="12" fill="#5fd4a8" stroke="#2b4468" stroke-width="4"/>
+          <rect x="24" y="92" width="32" height="6" fill="#c9d6f2"/>
+        </svg>
+      </div>
+      <!-- Planet bercincin -->
+      <div class="deco d-planet" aria-hidden="true">
+        <svg class="art" viewBox="0 0 120 100">
+          <g transform="rotate(-18 60 50)">
+            <path d="M8 50 A52 14 0 0 1 112 50" stroke="#ffc93c" stroke-width="8" fill="none"/>
+            <circle cx="60" cy="50" r="30" fill="#5fd4a8"/>
+            <circle cx="48" cy="40" r="6" fill="#3fb98e"/><circle cx="72" cy="58" r="8" fill="#3fb98e"/><circle cx="64" cy="35" r="3.5" fill="#3fb98e"/>
+            <path d="M8 50 A52 14 0 0 0 112 50" stroke="#ffc93c" stroke-width="8" fill="none"/>
+          </g>
+        </svg>
+      </div>
+      <!-- Astronot kecil -->
+      <div class="deco d-astro" aria-hidden="true">
+        <svg class="art" viewBox="0 0 90 112">
+          <rect x="18" y="56" width="12" height="28" rx="6" fill="#c9d6f2"/>
+          <rect x="26" y="54" width="38" height="40" rx="14" fill="#f3f7ff"/>
+          <rect x="60" y="58" width="12" height="26" rx="6" fill="#f3f7ff" transform="rotate(-22 66 58)"/>
+          <rect x="30" y="88" width="12" height="20" rx="6" fill="#f3f7ff"/><rect x="48" y="88" width="12" height="20" rx="6" fill="#f3f7ff"/>
+          <rect x="30" y="100" width="12" height="8" rx="4" fill="#ff7a3d"/><rect x="48" y="100" width="12" height="8" rx="4" fill="#ff7a3d"/>
+          <circle cx="45" cy="72" r="5" fill="#ff7a3d"/>
+          <circle cx="45" cy="34" r="26" fill="#f3f7ff" stroke="#c9d6f2" stroke-width="3"/>
+          <ellipse cx="45" cy="35" rx="18" ry="15" fill="#1b2a4e"/><ellipse cx="38" cy="30" rx="5" ry="3" fill="#fff" opacity=".7"/>
+        </svg>
+      </div>
+      <!-- Alien hijau -->
+      <div class="deco d-green" aria-hidden="true">
+        <svg class="art" viewBox="0 0 120 92">
+          <path d="M40 22 L34 4 M80 22 L86 4" stroke="#4aa82f" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="4" r="5" fill="#ffc93c"/><circle cx="86" cy="4" r="5" fill="#ffc93c"/>
+          <path d="M6 92 C6 42 30 16 60 16 C90 16 114 42 114 92Z" fill="#7ed957"/>
+          <circle cx="42" cy="52" r="15" fill="#fff"/><circle cx="78" cy="52" r="15" fill="#fff"/>
+          <circle cx="45" cy="54" r="7.5" fill="#1b2a4e"/><circle cx="75" cy="54" r="7.5" fill="#1b2a4e"/>
+          <circle cx="48" cy="51" r="2.6" fill="#fff"/><circle cx="78" cy="51" r="2.6" fill="#fff"/>
+          <path d="M50 78 Q60 87 70 78" stroke="#2f7a1c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <!-- UFO -->
+      <div class="deco d-ufo" aria-hidden="true">
+        <svg class="art" viewBox="0 0 160 112">
+          <path d="M44 56 C44 14 116 14 116 56Z" fill="#a8ecff"/>
+          <ellipse cx="80" cy="58" rx="72" ry="20" fill="#3ec1d3"/>
+          <ellipse cx="80" cy="52" rx="72" ry="16" fill="#58d8e8"/>
+          <circle cx="36" cy="58" r="4.5" fill="#ffc93c"/><circle cx="58" cy="64" r="4.5" fill="#ffc93c"/><circle cx="80" cy="67" r="4.5" fill="#ffc93c"/><circle cx="102" cy="64" r="4.5" fill="#ffc93c"/><circle cx="124" cy="58" r="4.5" fill="#ffc93c"/>
+          <path class="beam" d="M56 76 L24 112 L136 112 L104 76Z" fill="#ffc93c"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="block">
+    <div class="kicker">Pesta dimulai dalam</div>
+    <h2 id="count-title">Hitung mundur</h2>
+    <div class="timer" role="timer" aria-labelledby="count-title">
+      <div class="tbox t1"><b id="d">--</b><span>hari</span></div>
+      <div class="tbox t2"><b id="h">--</b><span>jam</span></div>
+      <div class="tbox t3"><b id="m">--</b><span>menit</span></div>
+      <div class="tbox t4"><b id="s">--</b><span>detik</span></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="kicker">Detail acara</div>
+    <h2>Kapan dan di mana</h2>
+    <div class="cards">
+      <div class="card"><div class="lab">Tanggal</div><strong>Sabtu, 9 Januari 2027</strong></div>
+      <div class="card"><div class="lab">Waktu</div><strong>10.00 sampai 13.00 WIB</strong></div>
+      <div class="card">
+        <div class="lab">Tempat</div><strong>Kedai Taman Sari</strong>
+        <p>Jl. Contoh No. 12, Sumedang, Jawa Barat</p>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sumedang" target="_blank" rel="noopener">Buka di Google Maps</a>
+      </div>
+      <div class="card"><div class="lab">Pakaian</div><strong>Astronot cilik</strong><p>Boleh pakai baju biru, kuning, atau warna favorit. Yang penting nyaman buat lari-lari.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="kicker">Rangkaian acara</div>
+    <h2>Seru-seruan di pesta</h2>
+    <ol class="plan">
+      <li><time>10.00</time><div><strong>Kumpul dan main bebas</strong><span>Datang, ketemu teman, kenalan sama kue roketnya.</span></div></li>
+      <li><time>10.30</time><div><strong>Permainan antariksa</strong><span>Lomba lempar bintang dan misi mencari planet.</span></div></li>
+      <li><time>11.30</time><div><strong>Tiup lilin dan potong kue</strong><span>Jangan lupa nyanyi yang kencang.</span></div></li>
+      <li><time>12.00</time><div><strong>Makan bersama</strong><span>Lalu foto bareng sebelum pulang.</span></div></li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <div class="kicker">Konfirmasi</div>
+    <h2>Bisa datang?</h2>
+    <p class="lead">Isi nama dan jumlah tamu. Tombol di bawah membuka WhatsApp dengan pesan yang sudah tertulis. Konfirmasi paling lambat 5 Januari 2027.</p>
+    <form id="rsvp" autocomplete="off">
+      <div class="field">
+        <label for="nama">Nama kamu</label>
+        <input id="nama" name="nama" type="text" placeholder="Contoh: Bunda Rina">
+      </div>
+      <div class="field">
+        <label for="jumlah">Jumlah tamu (termasuk kamu)</label>
+        <select id="jumlah" name="jumlah">
+          <option value="1">1 orang</option><option value="2">2 orang</option>
+          <option value="3">3 orang</option><option value="4">4 orang</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="status">Kehadiran</label>
+        <select id="status" name="status">
+          <option value="hadir">Kami hadir</option>
+          <option value="tidak">Maaf, belum bisa hadir</option>
+        </select>
+      </div>
+      <a class="btn" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Kirim lewat WhatsApp</a>
+      <p class="hint">Atau kirim manual ke <span id="nomor-teks">0812-3456-7890</span>. <button type="button" class="copy" id="salin">Salin nomor</button></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Sampai jumpa di 9 Januari!</b>
+    Nama, alamat, nomor, dan foto di halaman ini masih contoh. Ganti sebelum dibagikan.
+  </div>
+</footer>
+
+<script>
+  // Ubah bagian ini saja: waktu acara, nomor WhatsApp (format 62, tanpa + atau 0 di depan), dan nama anak.
+  var CONFIG = {
+    acara: "2027-01-09T10:00:00+07:00",
+    waNomor: "6281234567890",
+    waTampil: "0812-3456-7890",
+    anak: "Dani",
+    usia: 5
+  };
+
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Bintang berkelip di poster
+  var poster = document.querySelector(".poster");
+  [[8,5,10,0],[32,2,8,.8],[55,4,12,1.6],[72,8,8,.4],[90,22,10,1.2],[5,32,8,2],[95,42,8,.6],[10,60,10,1.4],[91,66,9,2.2],[50,97,8,.2],[24,86,8,1],[66,90,10,1.8]].forEach(function (s) {
+    var el = document.createElement("i");
+    el.className = "star"; el.setAttribute("aria-hidden", "true");
+    el.style.cssText = "left:" + s[0] + "%;top:" + s[1] + "%;width:" + s[2] + "px;height:" + s[2] + "px;animation-delay:" + s[3] + "s";
+    poster.appendChild(el);
+  });
+
+  // Ketuk ilustrasi untuk membuatnya melompat
+  document.querySelectorAll(".deco .art").forEach(function (art) {
+    art.addEventListener("click", function () {
+      art.classList.remove("hop"); void art.getBoundingClientRect(); art.classList.add("hop");
+    });
+    art.addEventListener("animationend", function () { art.classList.remove("hop"); });
+  });
+
+  // Letupan bintang
+  var warna = ["#ff7a3d", "#ffc93c", "#5fd4a8", "#b9a6ff", "#ffffff"];
+  function burst(x, y) {
+    if (reduce) return;
+    for (var i = 0; i < 24; i++) {
+      var b = document.createElement("i");
+      b.className = "bit";
+      b.style.left = x + "px"; b.style.top = y + "px";
+      b.style.background = warna[i % warna.length];
+      document.body.appendChild(b);
+      var a = Math.random() * Math.PI * 2, d = 60 + Math.random() * 100;
+      var anim = b.animate([
+        { transform: "translate(0,0) scale(1)", opacity: 1 },
+        { transform: "translate(" + Math.cos(a) * d + "px," + (Math.sin(a) * d + 40) + "px) rotate(" + Math.random() * 360 + "deg) scale(.4)", opacity: 0 }
+      ], { duration: 900 + Math.random() * 500, easing: "cubic-bezier(.2,.7,.3,1)" });
+      anim.onfinish = (function (el) { return function () { el.remove(); }; })(b);
+    }
+  }
+  document.getElementById("photo").addEventListener("click", function (e) { burst(e.clientX, e.clientY); });
+
+  // Hitung mundur
+  var target = new Date(CONFIG.acara).getTime();
+  function pad(n) { return String(n).padStart(2, "0"); }
+  function tick() {
+    var s = Math.floor(Math.max(0, target - Date.now()) / 1000);
+    document.getElementById("d").textContent = Math.floor(s / 86400);
+    document.getElementById("h").textContent = pad(Math.floor(s % 86400 / 3600));
+    document.getElementById("m").textContent = pad(Math.floor(s % 3600 / 60));
+    document.getElementById("s").textContent = pad(s % 60);
+  }
+  tick(); setInterval(tick, 1000);
+
+  // Konfirmasi lewat WhatsApp
+  var nama = document.getElementById("nama"), jumlah = document.getElementById("jumlah"),
+      status = document.getElementById("status"), wa = document.getElementById("wa");
+  document.getElementById("nomor-teks").textContent = CONFIG.waTampil;
+  function updateWa() {
+    var n = nama.value.trim(), ok = n.length > 0;
+    wa.setAttribute("aria-disabled", ok ? "false" : "true");
+    var teks = status.value === "hadir"
+      ? "Halo, saya " + n + " konfirmasi hadir di ulang tahun " + CONFIG.anak + " ke-" + CONFIG.usia + " pada 9 Januari 2027, jumlah " + jumlah.value + " orang."
+      : "Halo, saya " + n + " mohon maaf belum bisa hadir di ulang tahun " + CONFIG.anak + ". Selamat ulang tahun!";
+    wa.href = ok ? "https://wa.me/" + CONFIG.waNomor + "?text=" + encodeURIComponent(teks) : "#";
+  }
+  [nama, jumlah, status].forEach(function (el) { el.addEventListener("input", updateWa); });
+  document.getElementById("rsvp").addEventListener("submit", function (e) { e.preventDefault(); });
+  wa.addEventListener("click", function (e) {
+    if (wa.getAttribute("aria-disabled") === "true") { e.preventDefault(); return; }
+    burst(e.clientX, e.clientY);
+  });
+  updateWa();
+
+  var salin = document.getElementById("salin");
+  salin.addEventListener("click", function () {
+    var done = function () { salin.textContent = "Tersalin"; setTimeout(function () { salin.textContent = "Salin nomor"; }, 1600); };
+    try { navigator.clipboard.writeText(CONFIG.waTampil).then(done, function () {}); } catch (err) {}
+  });
+</script>
+
+</body></html>
