@@ -1,364 +1,333 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Ulang tahun Dani ke-5</title>
-<meta name="claude:search" content="Undangan ulang tahun anak laki-laki bertema luar angkasa dalam bahasa Indonesia. Ada foto anak di dalam awan putih, alien, planet, roket dan UFO yang bergerak pelan, hitung mundur, jadwal acara, dan konfirmasi hadir lewat WhatsApp. Mirip undangan digital pesta anak.">
+<title>Walimatul khitan Rafka</title>
+<meta name="claude:search" content="Undangan digital walimatul khitan (tasyakuran khitanan) berbahasa Indonesia. Ada cover dengan tombol buka undangan, ornamen gunungan dan awan bernuansa batik Jawa, hitung mundur, detail acara, ayat, galeri foto, amplop digital, dan konfirmasi hadir lewat WhatsApp. Mirip undangan khitan online.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Amiri:wght@400;700&family=Source+Serif+4:wght@400;600&display=swap">
 <style>
-/* Tata letak: poster tegak ala undangan cetak. Awan putih berisi foto di tengah, ilustrasi antariksa di pinggir, lalu kartu-kartu rincian di bawahnya.
-   Tampilan sengaja satu tema (malam antariksa), jadi semua warna ditetapkan eksplisit. */
+/* Tata letak: kolom tunggal sempit seperti undangan digital. Bagian bergantian krem dan merah marun, dipisah ornamen gunungan.
+   Satu tema hangat (kertas krem, soga, emas), jadi semua warna ditetapkan eksplisit. */
 :root {
-  --bg: #243457;
-  --bg-deep: #1b2848;
-  --card: #f3f7ff;
-  --ink: #2b4468;
-  --muted: #566b91;
-  --line: #d3def2;
-  --text: #f3f7ff;
-  --text-soft: #c3cfec;
-  --orange: #ff7a3d;
-  --yellow: #ffc93c;
-  --mint: #5fd4a8;
-  --lilac: #b9a6ff;
-  --dark: #1b2848;
-  --font-display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
-  --font-body: "Nunito", "Segoe UI", system-ui, sans-serif;
+  --paper: #f6ecd5;
+  --paper-2: #ecdbb8;
+  --ink: #3a2214;
+  --soft: #6b4e3a;
+  --maroon: #6a1a1e;
+  --maroon-deep: #47100f;
+  --gold: #b78629;
+  --gold-soft: #e6c77e;
+  --line: #d6bd8a;
+  --f-head: "Marcellus", "Palatino Linotype", Georgia, serif;
+  --f-body: "Source Serif 4", Georgia, serif;
+  --f-ar: "Amiri", "Traditional Arabic", serif;
 }
 * { box-sizing: border-box; }
-body {
-  background-color: var(--bg);
-  background-image:
-    radial-gradient(1.5px 1.5px at 30px 40px, rgba(255,255,255,.7), transparent 60%),
-    radial-gradient(1px 1px at 150px 90px, rgba(255,255,255,.55), transparent 60%),
-    radial-gradient(2px 2px at 210px 200px, rgba(255,226,140,.7), transparent 60%),
-    radial-gradient(1px 1px at 90px 170px, rgba(255,255,255,.5), transparent 60%);
-  background-size: 260px 260px, 190px 190px, 310px 310px, 140px 140px;
-  color: var(--text); font-family: var(--font-body); font-size: 17px; line-height: 1.55;
-}
+body { background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.7; }
 .wrap {
-  max-width: 600px; margin: 0 auto;
-  padding-left: max(18px, env(safe-area-inset-left, 0px));
-  padding-right: max(18px, env(safe-area-inset-right, 0px));
+  max-width: 560px; margin: 0 auto; text-align: center;
+  padding-left: max(22px, env(safe-area-inset-left, 0px));
+  padding-right: max(22px, env(safe-area-inset-right, 0px));
 }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.7rem, 6vw, 2.2rem); line-height: 1.1; margin: 0; text-wrap: balance; }
-:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--f-head); font-weight: 400; margin: 0; text-wrap: balance; line-height: 1.15; }
+h2 { font-size: clamp(1.9rem, 7vw, 2.4rem); }
+p { margin: 0; }
+.eyebrow { font-family: var(--f-head); letter-spacing: .22em; text-transform: uppercase; font-size: .82rem; color: var(--gold); }
+.ar { font-family: var(--f-ar); direction: rtl; line-height: 2; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
-/* ---------- Poster ---------- */
-.hero { overflow: hidden; }
-.poster { --pb: clamp(90px, 23vw, 140px); position: relative; padding-top: 34px; padding-bottom: var(--pb); }
-.blob { position: relative; width: 92%; margin: 0 auto; z-index: 1; }
-.blob-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.blob-body { position: relative; text-align: center; color: var(--ink); padding: 46px 9% 74px; }
-.invite { margin: 0 auto; max-width: 10.5em; font-size: 1.02rem; font-weight: 700; line-height: 1.35; }
-.arc { display: block; width: 100%; margin: 12px 0 -3%; overflow: visible; animation: pop .7s .1s cubic-bezier(.3,1.6,.5,1) both; }
-.smile { margin: -4% 0 0; animation-delay: .5s; }
-.arc text { font-family: var(--font-display); font-weight: 800; letter-spacing: .02em; fill: var(--ink); }
-.arc .hot { fill: var(--orange); }
-.photo { position: relative; width: 72%; aspect-ratio: 1.1 / 1; margin: 12px auto 12px; animation: pop .8s .3s cubic-bezier(.3,1.5,.5,1) both; cursor: pointer; }
-.photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; border: 5px solid #fff; box-shadow: 0 6px 18px rgba(43,68,104,.25); }
-.orbit { position: absolute; inset: -11px; border-radius: 50%; border: 3px dashed var(--orange); animation: spin 36s linear infinite; pointer-events: none; }
-.orbit i { position: absolute; top: -9px; left: 50%; width: 15px; height: 15px; margin-left: -7px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 3px var(--card); }
-.date { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 6.5vw, 2rem); margin: 8px 0 0; letter-spacing: .02em; }
-.info { display: grid; grid-template-columns: auto 1px 1fr; gap: 16px; align-items: center; margin: 16px auto 0; max-width: 17em; text-align: left; font-weight: 700; line-height: 1.3; }
-.info .bar { background: var(--ink); align-self: stretch; }
-.info small { display: block; font-weight: 400; color: var(--muted); font-size: .9rem; margin-top: 2px; }
+.sec { padding-block: 60px; }
+.sec .wrap > * + * { margin-top: 18px; }
+.paper2 { background: var(--paper-2); }
+.dark {
+  background-color: var(--maroon);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23e6c77e' stroke-opacity='.16' stroke-width='1.2'%3E%3Cellipse cx='24' cy='12' rx='6' ry='12'/%3E%3Cellipse cx='24' cy='36' rx='6' ry='12'/%3E%3Cellipse cx='12' cy='24' rx='12' ry='6'/%3E%3Cellipse cx='36' cy='24' rx='12' ry='6'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='2' fill='%23e6c77e' fill-opacity='.2'/%3E%3C/svg%3E");
+  color: var(--paper);
+}
+.dark .eyebrow { color: var(--gold-soft); }
+.dark .muted { color: #e8d6b4; }
+.muted { color: var(--soft); }
 
-/* ---------- Ilustrasi ---------- */
-.deco { position: absolute; z-index: 2; animation: bob 5s ease-in-out infinite; }
-.deco svg { display: block; width: 100%; height: auto; overflow: visible; cursor: pointer; }
-.art.hop { animation: hop .65s ease; }
-.d-alien { left: 1%; top: 5%; width: 24%; --r: -6deg; animation-duration: 5.2s; }
-.d-rocket { right: 1%; top: 3%; width: 18%; --r: 28deg; animation-duration: 6s; animation-delay: -1s; }
-.d-planet { left: 0; top: 46%; width: 24%; --r: 0deg; animation-duration: 7s; animation-delay: -2s; }
-.d-astro { right: 1%; top: 44%; width: 21%; --r: 10deg; animation-duration: 6.4s; animation-delay: -3s; }
-.d-green { left: 3%; top: calc(100% - var(--pb) - 30px); width: 31%; --r: 0deg; animation-duration: 4.6s; animation-delay: -1.4s; }
-.d-ufo { right: 0; top: calc(100% - var(--pb) - 34px); width: 38%; --r: -4deg; animation-duration: 5.6s; animation-delay: -.6s; }
-.flame { transform-box: fill-box; transform-origin: 50% 0; animation: flick .25s ease-in-out infinite alternate; }
-.beam { animation: beam 2.4s ease-in-out infinite; }
-.star { position: absolute; background: #fff; clip-path: polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%); animation: twinkle 3s ease-in-out infinite; z-index: 0; }
-.comet { position: absolute; top: 6%; left: -8%; width: 110px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, transparent, #fff); transform: rotate(28deg); opacity: 0; animation: comet 9s linear infinite 1.5s; z-index: 0; }
-.bit { position: fixed; z-index: 60; width: 10px; height: 10px; pointer-events: none; clip-path: polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%); }
+/* Gunungan dan pemisah */
+.k1 { fill: var(--gold-soft); stroke: var(--gold); stroke-width: 3; }
+.k2 { fill: var(--maroon); }
+.k3 { fill: none; stroke: var(--gold-soft); stroke-width: 2; }
+.k4 { fill: var(--gold-soft); }
+.divider { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 4px; }
+.divider::before, .divider::after { content: ""; height: 1px; width: 22%; background: currentColor; opacity: .35; }
+.divider svg { width: 22px; height: 28px; flex: none; }
+.dark .divider { color: var(--gold-soft); } .divider { color: var(--gold); }
 
-@keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.7); } to { opacity: 1; transform: none; } }
-@keyframes spin { to { transform: rotate(360deg); } }
-@keyframes bob { 0%,100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-10px) rotate(calc(var(--r, 0deg) + 3deg)); } }
-@keyframes hop { 0%,100% { transform: none; } 40% { transform: translateY(-24px) rotate(-6deg); } 70% { transform: scale(1.07,.93); } }
-@keyframes flick { from { transform: scaleY(.75); } to { transform: scaleY(1.25); } }
-@keyframes beam { 0%,100% { opacity: .16; } 50% { opacity: .38; } }
-@keyframes twinkle { 0%,100% { opacity: .3; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.1); } }
-@keyframes comet { 0% { transform: translate(0,0) rotate(28deg); opacity: 0; } 4% { opacity: 1; } 26% { transform: translate(520px,245px) rotate(28deg); opacity: 0; } 100% { transform: translate(520px,245px) rotate(28deg); opacity: 0; } }
-
-/* ---------- Bagian bawah ---------- */
-.block { padding-block: 40px 4px; }
-.kicker { color: var(--yellow); font-weight: 800; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
-.block h2 { margin-top: 6px; }
-.timer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 18px; }
-.tbox { border-radius: 22px; padding: 12px 4px 10px; text-align: center; color: var(--dark); }
-.tbox b { display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.8rem, 9vw, 2.6rem); line-height: 1; font-variant-numeric: tabular-nums; }
-.tbox span { font-size: 13px; font-weight: 800; }
-.t1 { background: var(--orange); } .t2 { background: var(--yellow); } .t3 { background: var(--mint); } .t4 { background: var(--lilac); }
-.cards { display: grid; gap: 12px; margin-top: 18px; }
-.card { background: var(--card); color: var(--ink); border-radius: 26px; padding: 18px 20px; min-width: 0; }
-.card .lab { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.card strong { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; line-height: 1.2; margin-top: 2px; }
-.card p { margin: 4px 0 0; color: var(--muted); }
-.maplink { display: inline-block; margin-top: 8px; font-weight: 800; color: var(--ink); text-underline-offset: 3px; }
-.plan { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 0; }
-.plan li { display: grid; grid-template-columns: 4.6rem 1fr; gap: 14px; position: relative; padding-bottom: 20px; }
-.plan li::before { content: ""; position: absolute; left: 4.6rem; top: 8px; bottom: -8px; border-left: 3px dashed var(--text-soft); margin-left: 6px; opacity: .6; }
-.plan li:last-child::before { display: none; }
-.plan time { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; color: var(--yellow); line-height: 1.5; }
-.plan div { padding-left: 22px; position: relative; min-width: 0; }
-.plan div::before { content: ""; position: absolute; left: -4px; top: 9px; width: 14px; height: 14px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px var(--bg); }
-.plan strong { display: block; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.5; }
-.plan span { color: var(--text-soft); }
-form { background: var(--card); color: var(--ink); border-radius: 30px; padding: 22px; display: grid; gap: 16px; margin-top: 18px; }
-.field { display: grid; gap: 6px; min-width: 0; }
-label { font-weight: 800; font-size: 15px; }
-input, select { font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 12px 14px; width: 100%; min-width: 0; }
-input:focus, select:focus { border-color: var(--orange); outline-color: var(--orange); }
-.btn { display: block; text-align: center; text-decoration: none; font: inherit; font-weight: 800; font-size: 1.05rem; padding: 15px 22px; border: 0; border-radius: 999px; background: var(--orange); color: var(--dark); cursor: pointer; }
+/* ---------- Cover ---------- */
+.hero {
+  position: relative; overflow: hidden;
+  background: radial-gradient(120% 80% at 50% 0%, #6a1a1e 0%, var(--maroon-deep) 70%);
+  color: var(--paper);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 44px); padding-bottom: 56px;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.hero .eyebrow { color: var(--gold-soft); }
+.kayon { display: block; width: 132px; height: auto; margin: 22px auto 10px; transform-origin: 50% 100%; animation: sway 6s ease-in-out infinite; filter: drop-shadow(0 10px 18px rgba(0,0,0,.35)); }
+.name { font-size: clamp(2.5rem, 11vw, 3.6rem); color: var(--gold-soft); margin-top: 6px; }
+.parents { margin-top: 12px; color: #ecdcbc; font-size: .98rem; }
+.date { font-family: var(--f-head); font-size: 1.15rem; letter-spacing: .06em; margin-top: 18px; }
+.guest { margin: 28px auto 0; max-width: 20rem; border: 1px solid rgba(230,199,126,.55); padding: 14px 16px; background: rgba(0,0,0,.18); }
+.guest small { display: block; letter-spacing: .08em; color: #ecdcbc; }
+.guest b { display: block; font-family: var(--f-head); font-weight: 400; font-size: 1.4rem; color: var(--paper); overflow-wrap: anywhere; }
+.btn {
+  display: inline-block; font: inherit; font-family: var(--f-head); letter-spacing: .08em; font-size: 1rem; text-decoration: none; cursor: pointer;
+  padding: 13px 26px; border: 1px solid var(--gold); background: var(--gold-soft); color: var(--maroon-deep);
+}
+.btn.ghost { background: transparent; color: var(--maroon); border-color: var(--maroon); }
+.dark .btn.ghost { color: var(--gold-soft); border-color: var(--gold-soft); }
 .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
-.hint { margin: 0; color: var(--muted); font-size: 15px; }
-.copy { background: none; border: 0; padding: 0; font: inherit; font-weight: 800; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.lead { margin: 10px 0 0; color: var(--text-soft); }
-footer { padding-block: 44px 40px; text-align: center; color: var(--text-soft); font-size: 15px; }
-footer b { display: block; color: var(--text); font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 4px; }
+.hero .btn { margin-top: 22px; animation: nudge 2.6s ease-in-out infinite; }
+.cloud { position: absolute; z-index: 0; width: 190px; opacity: .2; fill: var(--gold-soft); animation: drift 26s ease-in-out infinite alternate; }
+.c1 { top: 70px; left: -40px; } .c2 { top: 250px; right: -50px; width: 150px; animation-duration: 32s; animation-delay: -9s; } .c3 { bottom: 20px; left: 8%; width: 130px; animation-duration: 38s; animation-delay: -4s; }
+.spark { position: absolute; width: 8px; height: 8px; background: var(--gold-soft); clip-path: polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%); animation: twinkle 3.2s ease-in-out infinite; z-index: 0; }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-}
-@media (prefers-reduced-motion: no-preference) { .btn { transition: transform .15s; } .btn:hover { transform: translateY(-2px) scale(1.02); } }
+@keyframes sway { 0%,100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.2deg); } }
+@keyframes drift { from { transform: translateX(-24px); } to { transform: translateX(34px); } }
+@keyframes twinkle { 0%,100% { opacity: .2; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.15); } }
+@keyframes nudge { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+/* ---------- Isi ---------- */
+.salam { font-size: 1.5rem; margin-bottom: 4px; }
+.arch { width: 190px; aspect-ratio: 3 / 4; margin: 26px auto 0; border-radius: 95px 95px 6px 6px; border: 3px solid var(--gold); padding: 7px; background: var(--paper); }
+.arch div { height: 100%; border-radius: 88px 88px 2px 2px; background: linear-gradient(170deg, #d9b97d, #a8782f); display: grid; place-items: center; color: #fff6e0; font-size: .9rem; padding: 12px; }
+.child { font-size: clamp(1.7rem, 6.5vw, 2.1rem); color: var(--maroon); }
+.facts { display: grid; gap: 0; margin-top: 26px !important; border-top: 1px solid var(--gold); text-align: left; }
+.fact { display: grid; grid-template-columns: 6.5rem 1fr; gap: 4px 18px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.fact dt { color: var(--gold); font-family: var(--f-head); letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; padding-top: 5px; }
+.fact dd { margin: 0; min-width: 0; }
+.fact strong { font-family: var(--f-head); font-weight: 400; font-size: 1.25rem; display: block; line-height: 1.3; }
+@media (max-width: 440px) { .fact { grid-template-columns: 1fr; } .fact dt { padding-top: 0; } }
+.list { list-style: none; padding: 0; margin: 20px 0 0 !important; display: grid; gap: 8px; font-family: var(--f-head); font-size: 1.15rem; }
+.timer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 24px !important; }
+.tb { border: 1px solid var(--gold-soft); background: rgba(0,0,0,.2); padding: 14px 2px 10px; }
+.tb b { display: block; font-family: var(--f-head); font-weight: 400; font-size: clamp(1.9rem, 9vw, 2.6rem); line-height: 1; color: var(--gold-soft); font-variant-numeric: tabular-nums; }
+.tb span { font-size: .85rem; letter-spacing: .08em; }
+.verse { margin-top: 20px !important; padding: 26px 20px; border: 1px solid var(--gold); background: var(--paper); }
+.verse .ar { font-size: 1.7rem; color: var(--maroon); }
+.verse p + p { margin-top: 12px; }
+.verse cite { display: block; margin-top: 12px; font-style: normal; font-family: var(--f-head); letter-spacing: .08em; color: var(--gold); }
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 22px !important; }
+.tile { aspect-ratio: 4 / 5; display: grid; place-items: center; color: #fff6e0; font-size: .9rem; padding: 10px; min-width: 0; }
+.tile:nth-child(1) { background: linear-gradient(160deg, #a8782f, #6a1a1e); }
+.tile:nth-child(2) { background: linear-gradient(160deg, #6a1a1e, #47100f); border-radius: 80px 80px 0 0; }
+.tile:nth-child(3) { background: linear-gradient(160deg, #47100f, #a8782f); border-radius: 0 0 80px 80px; }
+.tile:nth-child(4) { background: linear-gradient(160deg, #d9b97d, #6a1a1e); }
+.bank { border: 1px solid var(--gold-soft); background: rgba(0,0,0,.2); padding: 20px; display: grid; gap: 4px; }
+.bank b { font-family: var(--f-head); font-weight: 400; font-size: 1.15rem; color: var(--gold-soft); letter-spacing: .1em; }
+.bank .no { font-family: var(--f-head); font-size: 1.7rem; letter-spacing: .08em; overflow-wrap: anywhere; user-select: all; }
+.bank .btn { justify-self: center; margin-top: 10px; padding: 9px 20px; font-size: .92rem; }
+.banks { display: grid; gap: 14px; margin-top: 22px !important; }
+form { text-align: left; display: grid; gap: 16px; margin-top: 22px !important; background: var(--paper); border: 1px solid var(--gold); padding: 22px; }
+.field { display: grid; gap: 6px; min-width: 0; }
+label { font-family: var(--f-head); letter-spacing: .06em; }
+input, select, textarea { font: inherit; color: var(--ink); background: #fffaf0; border: 1px solid var(--line); border-radius: 0; padding: 12px 14px; width: 100%; min-width: 0; }
+textarea { min-height: 96px; resize: vertical; }
+input:focus, select:focus, textarea:focus { border-color: var(--maroon); outline-color: var(--maroon); }
+form .btn { background: var(--maroon); color: var(--paper); border-color: var(--maroon); text-align: center; }
+.sign { font-family: var(--f-head); font-size: 1.4rem; color: var(--gold-soft); }
+footer { background: var(--maroon-deep); color: #e8d6b4; text-align: center; padding-block: 28px; font-size: .9rem; }
+footer .wrap { padding-block: 0; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 
-<header class="hero">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="kayon" viewBox="0 0 200 250">
+      <path class="k1" d="M100 6 C108 38 152 58 152 112 C152 172 132 214 100 238 C68 214 48 172 48 112 C48 58 92 38 100 6Z"/>
+      <path class="k2" d="M100 40 C106 62 134 76 134 114 C134 156 120 188 100 206 C80 188 66 156 66 114 C66 76 94 62 100 40Z"/>
+      <path class="k3" d="M100 58 L128 112 L100 166 L72 112Z"/>
+      <path class="k4" d="M100 84 L116 112 L100 140 L84 112Z"/>
+      <circle class="k2" cx="100" cy="112" r="6"/>
+      <path class="k3" d="M100 166 L100 204 M84 178 L116 178 M88 192 L112 192"/>
+      <path class="k3" d="M100 58 L100 40"/>
+    </symbol>
+    <symbol id="awan" viewBox="0 0 140 60">
+      <path d="M6 56 C-2 38 14 28 28 32 C30 12 54 6 66 20 C78 2 106 8 108 30 C128 26 142 42 132 56Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero" id="cover">
+  <svg class="cloud c1" aria-hidden="true"><use href="#awan"/></svg>
+  <svg class="cloud c2" aria-hidden="true"><use href="#awan"/></svg>
+  <svg class="cloud c3" aria-hidden="true"><use href="#awan"/></svg>
+  <i class="spark" style="left:12%;top:36%;animation-delay:.3s" aria-hidden="true"></i>
+  <i class="spark" style="left:86%;top:30%;animation-delay:1.4s;width:6px;height:6px" aria-hidden="true"></i>
+  <i class="spark" style="left:78%;top:74%;animation-delay:2.2s" aria-hidden="true"></i>
+  <i class="spark" style="left:18%;top:80%;animation-delay:.9s;width:6px;height:6px" aria-hidden="true"></i>
   <div class="wrap">
-    <div class="poster">
-      <span class="comet" aria-hidden="true"></span>
-
-      <div class="blob">
-        <svg class="blob-bg" viewBox="0 0 400 560" preserveAspectRatio="none" aria-hidden="true">
-          <path fill="#f3f7ff" d="M100,24 C150,4 250,4 300,24 C362,46 376,96 362,138 C352,166 372,196 382,244 C394,292 374,340 352,372 C334,398 358,424 366,462 C376,514 320,548 240,550 C170,552 84,548 48,510 C20,478 40,438 56,408 C60,382 22,350 16,300 C8,248 30,214 46,184 C60,158 30,126 38,92 C44,60 70,36 100,24 Z"/>
-        </svg>
-        <div class="blob-body">
-          <h1 class="sr-only">Ulang tahun Dani ke-5</h1>
-          <p class="invite">Teman-teman, datang ya ke pesta</p>
-          <svg class="arc" viewBox="0 10 400 100" aria-hidden="true">
-            <defs><path id="p-atas" d="M0 100 A520 520 0 0 1 400 100"/></defs>
-            <text font-size="43" text-anchor="middle"><textPath href="#p-atas" startOffset="50%">ULANG TAHUN</textPath></text>
-          </svg>
-          <div class="photo" id="photo">
-            <div class="orbit" aria-hidden="true"><i></i></div>
-            <img alt="Foto Dani" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 270'%3E%3Crect width='300' height='270' fill='%23b8d4f0'/%3E%3Ccircle cx='150' cy='108' r='48' fill='%23f2c7a5'/%3E%3Cpath d='M100 100c0-42 30-56 50-56s50 14 50 56c-12-18-30-26-50-26s-38 8-50 26z' fill='%235a3a22'/%3E%3Cpath d='M58 270c4-62 38-96 92-96s88 34 92 96z' fill='%236b86c9'/%3E%3Ctext x='150' y='252' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23fff'%3EGanti dengan foto%3C/text%3E%3C/svg%3E">
-          </div>
-          <svg class="arc smile" viewBox="0 -20 400 90" aria-hidden="true">
-            <defs><path id="p-bawah" d="M0 14 A520 520 0 0 0 400 14"/></defs>
-            <text font-size="52" text-anchor="middle"><textPath href="#p-bawah" startOffset="50%">DANI <tspan class="hot">KE-5</tspan></textPath></text>
-          </svg>
-          <p class="date">9 Januari 2027</p>
-          <div class="info">
-            <div>Jam 10<br>Pagi</div>
-            <div class="bar"></div>
-            <div>Kedai Taman Sari<small>Jl. Contoh No. 12, Sumedang</small></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Alien bermata satu -->
-      <div class="deco d-alien" aria-hidden="true">
-        <svg class="art" viewBox="0 0 100 110">
-          <path d="M50 10 L50 28" stroke="#7a5cff" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="8" r="6" fill="#ffc93c"/>
-          <path d="M16 94 C6 60 20 28 50 28 C80 28 94 60 84 94 C72 104 28 104 16 94Z" fill="#b9a6ff"/>
-          <circle cx="50" cy="60" r="21" fill="#fff"/><circle cx="53" cy="62" r="10.5" fill="#1b2a4e"/><circle cx="57" cy="58" r="3.6" fill="#fff"/>
-          <path d="M40 88 Q50 97 60 88" stroke="#4b3aa8" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-          <circle cx="24" cy="76" r="4.5" fill="#9a86f0"/><circle cx="78" cy="72" r="5.5" fill="#9a86f0"/>
-        </svg>
-      </div>
-      <!-- Roket -->
-      <div class="deco d-rocket" aria-hidden="true">
-        <svg class="art" viewBox="0 0 80 150">
-          <path class="flame" d="M30 102 Q40 146 50 102Z" fill="#ffc93c"/>
-          <path d="M22 80 L4 110 L24 102Z" fill="#ff7a3d"/><path d="M58 80 L76 110 L56 102Z" fill="#ff7a3d"/>
-          <path d="M40 4 C62 30 64 70 58 104 L22 104 C16 70 18 30 40 4Z" fill="#f3f7ff"/>
-          <path d="M40 4 C48 14 53 22 55 32 L25 32 C27 22 32 14 40 4Z" fill="#ff7a3d"/>
-          <circle cx="40" cy="58" r="12" fill="#5fd4a8" stroke="#2b4468" stroke-width="4"/>
-          <rect x="24" y="92" width="32" height="6" fill="#c9d6f2"/>
-        </svg>
-      </div>
-      <!-- Planet bercincin -->
-      <div class="deco d-planet" aria-hidden="true">
-        <svg class="art" viewBox="0 0 120 100">
-          <g transform="rotate(-18 60 50)">
-            <path d="M8 50 A52 14 0 0 1 112 50" stroke="#ffc93c" stroke-width="8" fill="none"/>
-            <circle cx="60" cy="50" r="30" fill="#5fd4a8"/>
-            <circle cx="48" cy="40" r="6" fill="#3fb98e"/><circle cx="72" cy="58" r="8" fill="#3fb98e"/><circle cx="64" cy="35" r="3.5" fill="#3fb98e"/>
-            <path d="M8 50 A52 14 0 0 0 112 50" stroke="#ffc93c" stroke-width="8" fill="none"/>
-          </g>
-        </svg>
-      </div>
-      <!-- Astronot kecil -->
-      <div class="deco d-astro" aria-hidden="true">
-        <svg class="art" viewBox="0 0 90 112">
-          <rect x="18" y="56" width="12" height="28" rx="6" fill="#c9d6f2"/>
-          <rect x="26" y="54" width="38" height="40" rx="14" fill="#f3f7ff"/>
-          <rect x="60" y="58" width="12" height="26" rx="6" fill="#f3f7ff" transform="rotate(-22 66 58)"/>
-          <rect x="30" y="88" width="12" height="20" rx="6" fill="#f3f7ff"/><rect x="48" y="88" width="12" height="20" rx="6" fill="#f3f7ff"/>
-          <rect x="30" y="100" width="12" height="8" rx="4" fill="#ff7a3d"/><rect x="48" y="100" width="12" height="8" rx="4" fill="#ff7a3d"/>
-          <circle cx="45" cy="72" r="5" fill="#ff7a3d"/>
-          <circle cx="45" cy="34" r="26" fill="#f3f7ff" stroke="#c9d6f2" stroke-width="3"/>
-          <ellipse cx="45" cy="35" rx="18" ry="15" fill="#1b2a4e"/><ellipse cx="38" cy="30" rx="5" ry="3" fill="#fff" opacity=".7"/>
-        </svg>
-      </div>
-      <!-- Alien hijau -->
-      <div class="deco d-green" aria-hidden="true">
-        <svg class="art" viewBox="0 0 120 92">
-          <path d="M40 22 L34 4 M80 22 L86 4" stroke="#4aa82f" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="4" r="5" fill="#ffc93c"/><circle cx="86" cy="4" r="5" fill="#ffc93c"/>
-          <path d="M6 92 C6 42 30 16 60 16 C90 16 114 42 114 92Z" fill="#7ed957"/>
-          <circle cx="42" cy="52" r="15" fill="#fff"/><circle cx="78" cy="52" r="15" fill="#fff"/>
-          <circle cx="45" cy="54" r="7.5" fill="#1b2a4e"/><circle cx="75" cy="54" r="7.5" fill="#1b2a4e"/>
-          <circle cx="48" cy="51" r="2.6" fill="#fff"/><circle cx="78" cy="51" r="2.6" fill="#fff"/>
-          <path d="M50 78 Q60 87 70 78" stroke="#2f7a1c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <!-- UFO -->
-      <div class="deco d-ufo" aria-hidden="true">
-        <svg class="art" viewBox="0 0 160 112">
-          <path d="M44 56 C44 14 116 14 116 56Z" fill="#a8ecff"/>
-          <ellipse cx="80" cy="58" rx="72" ry="20" fill="#3ec1d3"/>
-          <ellipse cx="80" cy="52" rx="72" ry="16" fill="#58d8e8"/>
-          <circle cx="36" cy="58" r="4.5" fill="#ffc93c"/><circle cx="58" cy="64" r="4.5" fill="#ffc93c"/><circle cx="80" cy="67" r="4.5" fill="#ffc93c"/><circle cx="102" cy="64" r="4.5" fill="#ffc93c"/><circle cx="124" cy="58" r="4.5" fill="#ffc93c"/>
-          <path class="beam" d="M56 76 L24 112 L136 112 L104 76Z" fill="#ffc93c"/>
-        </svg>
-      </div>
+    <div class="eyebrow">Walimatul Khitan</div>
+    <svg class="kayon" viewBox="0 0 200 250" role="img" aria-label="Ornamen gunungan"><use href="#kayon"/></svg>
+    <h1 class="name" id="nama-anak">Ahmad Rafka</h1>
+    <p class="parents">Putra dari Bapak Fauzi Rahman<br>dan Ibu Siti Aminah</p>
+    <p class="date">Minggu, 17 Januari 2027</p>
+    <div class="guest">
+      <small>Kepada Yth. Bapak/Ibu/Saudara/i</small>
+      <b id="tamu">Tamu undangan</b>
     </div>
+    <button class="btn" type="button" id="buka">Buka Undangan</button>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="block">
-    <div class="kicker">Pesta dimulai dalam</div>
-    <h2 id="count-title">Hitung mundur</h2>
-    <div class="timer" role="timer" aria-labelledby="count-title">
-      <div class="tbox t1"><b id="d">--</b><span>hari</span></div>
-      <div class="tbox t2"><b id="h">--</b><span>jam</span></div>
-      <div class="tbox t3"><b id="m">--</b><span>menit</span></div>
-      <div class="tbox t4"><b id="s">--</b><span>detik</span></div>
+<main>
+  <section class="sec" id="pembuka">
+    <div class="wrap">
+      <p class="ar" style="font-size:2rem;color:var(--maroon)">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <div class="divider"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#kayon"/></svg></div>
+      <h2 class="salam">Assalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+      <p class="muted">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara tasyakuran khitanan putra kami.</p>
+      <div class="arch" role="img" aria-label="Tempat foto anak"><div>Ganti dengan foto</div></div>
+      <h3 class="child">Ahmad Rafka Pratama</h3>
+      <p class="muted">Khitanan telah dilaksanakan dengan lancar. Sebagai rasa syukur, kami mengadakan tasyakuran sederhana. Kami berharap Rafka tumbuh menjadi anak yang saleh, berbakti kepada orang tua, dan bermanfaat bagi sesama.</p>
+      <a class="btn ghost" id="kalender" href="#" target="_blank" rel="noopener">Simpan ke Kalender</a>
     </div>
   </section>
 
-  <section class="block">
-    <div class="kicker">Detail acara</div>
-    <h2>Kapan dan di mana</h2>
-    <div class="cards">
-      <div class="card"><div class="lab">Tanggal</div><strong>Sabtu, 9 Januari 2027</strong></div>
-      <div class="card"><div class="lab">Waktu</div><strong>10.00 sampai 13.00 WIB</strong></div>
-      <div class="card">
-        <div class="lab">Tempat</div><strong>Kedai Taman Sari</strong>
-        <p>Jl. Contoh No. 12, Sumedang, Jawa Barat</p>
-        <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sumedang" target="_blank" rel="noopener">Buka di Google Maps</a>
-      </div>
-      <div class="card"><div class="lab">Pakaian</div><strong>Astronot cilik</strong><p>Boleh pakai baju biru, kuning, atau warna favorit. Yang penting nyaman buat lari-lari.</p></div>
+  <section class="sec paper2" id="acara">
+    <div class="wrap">
+      <div class="eyebrow">Detail acara</div>
+      <h2>Tasyakuran Khitanan</h2>
+      <dl class="facts">
+        <div class="fact"><dt>Hari</dt><dd><strong>Minggu, 17 Januari 2027</strong></dd></div>
+        <div class="fact"><dt>Waktu</dt><dd><strong>10.00 WIB sampai selesai</strong></dd></div>
+        <div class="fact"><dt>Tempat</dt><dd><strong>Kediaman Bapak Fauzi Rahman</strong><span class="muted">Jl. Contoh No. 12, Sumedang, Jawa Barat</span><br><a class="btn ghost" style="margin-top:12px;padding:9px 20px;font-size:.92rem" id="peta" href="#" target="_blank" rel="noopener">Lihat Lokasi</a></dd></div>
+      </dl>
+      <div class="divider"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#kayon"/></svg></div>
+      <h3 style="font-size:1.3rem">Turut mengundang</h3>
+      <ul class="list">
+        <li>Keluarga Besar Bapak H. Ahmad Sobari</li>
+        <li>Keluarga Besar Ibu Hj. Aisyah</li>
+        <li>Warga RT 03 / RW 05</li>
+      </ul>
     </div>
   </section>
 
-  <section class="block">
-    <div class="kicker">Rangkaian acara</div>
-    <h2>Seru-seruan di pesta</h2>
-    <ol class="plan">
-      <li><time>10.00</time><div><strong>Kumpul dan main bebas</strong><span>Datang, ketemu teman, kenalan sama kue roketnya.</span></div></li>
-      <li><time>10.30</time><div><strong>Permainan antariksa</strong><span>Lomba lempar bintang dan misi mencari planet.</span></div></li>
-      <li><time>11.30</time><div><strong>Tiup lilin dan potong kue</strong><span>Jangan lupa nyanyi yang kencang.</span></div></li>
-      <li><time>12.00</time><div><strong>Makan bersama</strong><span>Lalu foto bareng sebelum pulang.</span></div></li>
-    </ol>
+  <section class="sec dark" id="hitung">
+    <div class="wrap">
+      <div class="eyebrow">Menghitung hari</div>
+      <h2 id="jdl-hitung">Acara dimulai dalam</h2>
+      <div class="timer" role="timer" aria-labelledby="jdl-hitung">
+        <div class="tb"><b id="d">--</b><span>Hari</span></div>
+        <div class="tb"><b id="h">--</b><span>Jam</span></div>
+        <div class="tb"><b id="m">--</b><span>Menit</span></div>
+        <div class="tb"><b id="s">--</b><span>Detik</span></div>
+      </div>
+    </div>
   </section>
 
-  <section class="block">
-    <div class="kicker">Konfirmasi</div>
-    <h2>Bisa datang?</h2>
-    <p class="lead">Isi nama dan jumlah tamu. Tombol di bawah membuka WhatsApp dengan pesan yang sudah tertulis. Konfirmasi paling lambat 5 Januari 2027.</p>
-    <form id="rsvp" autocomplete="off">
-      <div class="field">
-        <label for="nama">Nama kamu</label>
-        <input id="nama" name="nama" type="text" placeholder="Contoh: Bunda Rina">
+  <section class="sec" id="ayat">
+    <div class="wrap">
+      <div class="eyebrow">Doa untuk buah hati</div>
+      <div class="verse">
+        <p class="ar">رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَذُرِّيّٰتِنَا قُرَّةَ اَعْيُنٍ وَّاجْعَلْنَا لِلْمُتَّقِيْنَ اِمَامًا</p>
+        <p class="muted">"Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa."</p>
+        <cite>QS. Al-Furqan: 74</cite>
       </div>
-      <div class="field">
-        <label for="jumlah">Jumlah tamu (termasuk kamu)</label>
-        <select id="jumlah" name="jumlah">
-          <option value="1">1 orang</option><option value="2">2 orang</option>
-          <option value="3">3 orang</option><option value="4">4 orang</option>
-        </select>
+    </div>
+  </section>
+
+  <section class="sec paper2" id="galeri">
+    <div class="wrap">
+      <div class="eyebrow">Galeri</div>
+      <h2>Momen Rafka</h2>
+      <div class="gallery">
+        <div class="tile">Foto 1</div><div class="tile">Foto 2</div>
+        <div class="tile">Foto 3</div><div class="tile">Foto 4</div>
       </div>
-      <div class="field">
-        <label for="status">Kehadiran</label>
-        <select id="status" name="status">
-          <option value="hadir">Kami hadir</option>
-          <option value="tidak">Maaf, belum bisa hadir</option>
-        </select>
+    </div>
+  </section>
+
+  <section class="sec dark" id="amplop">
+    <div class="wrap">
+      <div class="eyebrow">Amplop digital</div>
+      <h2>Tanda kasih</h2>
+      <p class="muted">Doa restu Bapak/Ibu sudah sangat berarti. Jika ingin berbagi tanda kasih, bisa lewat rekening di bawah ini.</p>
+      <div class="banks">
+        <div class="bank">
+          <b>BANK CONTOH</b>
+          <div class="no" id="no1">1234 5678 90</div>
+          <span class="muted">a.n. Fauzi Rahman</span>
+          <button type="button" class="btn ghost" data-copy="no1" data-label="Salin nomor rekening">Salin nomor rekening</button>
+        </div>
+        <div class="bank">
+          <b>ALAMAT KIRIM HADIAH</b>
+          <div id="almt" style="font-size:1.05rem">Jl. Contoh No. 12, Sumedang, Jawa Barat 45311</div>
+          <button type="button" class="btn ghost" data-copy="almt" data-label="Salin alamat">Salin alamat</button>
+        </div>
       </div>
-      <a class="btn" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Kirim lewat WhatsApp</a>
-      <p class="hint">Atau kirim manual ke <span id="nomor-teks">0812-3456-7890</span>. <button type="button" class="copy" id="salin">Salin nomor</button></p>
-    </form>
+    </div>
+  </section>
+
+  <section class="sec" id="rsvp">
+    <div class="wrap">
+      <div class="eyebrow">Konfirmasi kehadiran</div>
+      <h2>Bisa hadir?</h2>
+      <p class="muted">Isi data di bawah, lalu kirim lewat WhatsApp. Mohon konfirmasi paling lambat 14 Januari 2027.</p>
+      <form id="form" autocomplete="off">
+        <div class="field"><label for="in-nama">Nama</label><input id="in-nama" type="text" placeholder="Nama lengkap"></div>
+        <div class="field"><label for="in-hadir">Kehadiran</label>
+          <select id="in-hadir"><option value="hadir">Insyaallah hadir</option><option value="ragu">Belum pasti</option><option value="tidak">Mohon maaf, tidak bisa hadir</option></select>
+        </div>
+        <div class="field"><label for="in-pesan">Ucapan dan doa</label><textarea id="in-pesan" placeholder="Tulis ucapan untuk Rafka"></textarea></div>
+        <a class="btn" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Kirim lewat WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec dark" id="penutup">
+    <div class="wrap">
+      <div class="divider"><svg viewBox="0 0 200 250" aria-hidden="true"><use href="#kayon"/></svg></div>
+      <p>Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Atas kehadiran dan doanya, kami ucapkan terima kasih.</p>
+      <h2 class="salam" style="font-size:1.4rem">Wassalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+      <p class="muted">Kami yang berbahagia,</p>
+      <p class="sign">Keluarga Bapak Fauzi Rahman</p>
+    </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <b>Sampai jumpa di 9 Januari!</b>
-    Nama, alamat, nomor, dan foto di halaman ini masih contoh. Ganti sebelum dibagikan.
-  </div>
-</footer>
+<footer><div class="wrap">Nama, alamat, nomor rekening, dan foto di halaman ini masih contoh. Ganti sebelum dibagikan.</div></footer>
 
 <script>
-  // Ubah bagian ini saja: waktu acara, nomor WhatsApp (format 62, tanpa + atau 0 di depan), dan nama anak.
+  // Ubah bagian ini saja. Nomor WhatsApp memakai format 62, tanpa + atau 0 di depan.
   var CONFIG = {
-    acara: "2027-01-09T10:00:00+07:00",
-    waNomor: "6281234567890",
-    waTampil: "0812-3456-7890",
-    anak: "Dani",
-    usia: 5
+    anak: "Rafka",
+    mulai: "2027-01-17T10:00:00+07:00",
+    selesai: "2027-01-17T13:00:00+07:00",
+    tempat: "Kediaman Bapak Fauzi Rahman, Jl. Contoh No. 12, Sumedang, Jawa Barat",
+    petaQuery: "Sumedang, Jawa Barat",
+    waNomor: "6281234567890"
   };
 
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Bintang berkelip di poster
-  var poster = document.querySelector(".poster");
-  [[8,5,10,0],[32,2,8,.8],[55,4,12,1.6],[72,8,8,.4],[90,22,10,1.2],[5,32,8,2],[95,42,8,.6],[10,60,10,1.4],[91,66,9,2.2],[50,97,8,.2],[24,86,8,1],[66,90,10,1.8]].forEach(function (s) {
-    var el = document.createElement("i");
-    el.className = "star"; el.setAttribute("aria-hidden", "true");
-    el.style.cssText = "left:" + s[0] + "%;top:" + s[1] + "%;width:" + s[2] + "px;height:" + s[2] + "px;animation-delay:" + s[3] + "s";
-    poster.appendChild(el);
-  });
-
-  // Ketuk ilustrasi untuk membuatnya melompat
-  document.querySelectorAll(".deco .art").forEach(function (art) {
-    art.addEventListener("click", function () {
-      art.classList.remove("hop"); void art.getBoundingClientRect(); art.classList.add("hop");
-    });
-    art.addEventListener("animationend", function () { art.classList.remove("hop"); });
-  });
-
-  // Letupan bintang
-  var warna = ["#ff7a3d", "#ffc93c", "#5fd4a8", "#b9a6ff", "#ffffff"];
-  function burst(x, y) {
-    if (reduce) return;
-    for (var i = 0; i < 24; i++) {
-      var b = document.createElement("i");
-      b.className = "bit";
-      b.style.left = x + "px"; b.style.top = y + "px";
-      b.style.background = warna[i % warna.length];
-      document.body.appendChild(b);
-      var a = Math.random() * Math.PI * 2, d = 60 + Math.random() * 100;
-      var anim = b.animate([
-        { transform: "translate(0,0) scale(1)", opacity: 1 },
-        { transform: "translate(" + Math.cos(a) * d + "px," + (Math.sin(a) * d + 40) + "px) rotate(" + Math.random() * 360 + "deg) scale(.4)", opacity: 0 }
-      ], { duration: 900 + Math.random() * 500, easing: "cubic-bezier(.2,.7,.3,1)" });
-      anim.onfinish = (function (el) { return function () { el.remove(); }; })(b);
-    }
+  // Nama tamu dari alamat, misalnya ...#to-budi-santoso menjadi "Budi Santoso"
+  function setTamu() {
+    var m = /^#to-([A-Za-z0-9-]+)$/.exec(location.hash), el = document.getElementById("tamu");
+    var nama = m ? m[1].split("-").filter(Boolean).map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(" ") : "";
+    el.textContent = nama || "Tamu undangan";
+    var f = document.getElementById("in-nama");
+    if (nama && !f.value) { f.value = nama; updateWa(); }
   }
-  document.getElementById("photo").addEventListener("click", function (e) { burst(e.clientX, e.clientY); });
+
+  document.getElementById("buka").addEventListener("click", function () {
+    document.getElementById("pembuka").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+  });
+
+  // Kalender dan peta
+  function utc(iso) { return new Date(iso).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
+  document.getElementById("kalender").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+    + "&text=" + encodeURIComponent("Tasyakuran khitanan " + CONFIG.anak)
+    + "&dates=" + utc(CONFIG.mulai) + "/" + utc(CONFIG.selesai)
+    + "&location=" + encodeURIComponent(CONFIG.tempat)
+    + "&details=" + encodeURIComponent("Walimatul khitan " + CONFIG.anak);
+  document.getElementById("peta").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.petaQuery);
 
   // Hitung mundur
-  var target = new Date(CONFIG.acara).getTime();
+  var target = new Date(CONFIG.mulai).getTime();
   function pad(n) { return String(n).padStart(2, "0"); }
   function tick() {
     var s = Math.floor(Math.max(0, target - Date.now()) / 1000);
@@ -369,31 +338,35 @@ footer b { display: block; color: var(--text); font-family: var(--font-display);
   }
   tick(); setInterval(tick, 1000);
 
-  // Konfirmasi lewat WhatsApp
-  var nama = document.getElementById("nama"), jumlah = document.getElementById("jumlah"),
-      status = document.getElementById("status"), wa = document.getElementById("wa");
-  document.getElementById("nomor-teks").textContent = CONFIG.waTampil;
+  // Salin nomor rekening dan alamat
+  document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var src = document.getElementById(btn.getAttribute("data-copy"));
+      var done = function () { btn.textContent = "Tersalin"; setTimeout(function () { btn.textContent = btn.getAttribute("data-label"); }, 1600); };
+      var pilih = function () {
+        try { var r = document.createRange(); r.selectNodeContents(src); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); } catch (e) {}
+      };
+      try { navigator.clipboard.writeText(src.textContent.trim()).then(done, pilih); } catch (e) { pilih(); }
+    });
+  });
+
+  // RSVP lewat WhatsApp
+  var inNama = document.getElementById("in-nama"), inHadir = document.getElementById("in-hadir"),
+      inPesan = document.getElementById("in-pesan"), wa = document.getElementById("wa");
   function updateWa() {
-    var n = nama.value.trim(), ok = n.length > 0;
+    var n = inNama.value.trim(), ok = n.length > 0;
     wa.setAttribute("aria-disabled", ok ? "false" : "true");
-    var teks = status.value === "hadir"
-      ? "Halo, saya " + n + " konfirmasi hadir di ulang tahun " + CONFIG.anak + " ke-" + CONFIG.usia + " pada 9 Januari 2027, jumlah " + jumlah.value + " orang."
-      : "Halo, saya " + n + " mohon maaf belum bisa hadir di ulang tahun " + CONFIG.anak + ". Selamat ulang tahun!";
+    var status = { hadir: "insyaallah hadir", ragu: "belum bisa memastikan hadir", tidak: "mohon maaf tidak bisa hadir" }[inHadir.value];
+    var teks = "Assalamu'alaikum, saya " + n + " " + status + " di tasyakuran khitanan " + CONFIG.anak + " pada 17 Januari 2027."
+      + (inPesan.value.trim() ? "\n\nUcapan: " + inPesan.value.trim() : "");
     wa.href = ok ? "https://wa.me/" + CONFIG.waNomor + "?text=" + encodeURIComponent(teks) : "#";
   }
-  [nama, jumlah, status].forEach(function (el) { el.addEventListener("input", updateWa); });
-  document.getElementById("rsvp").addEventListener("submit", function (e) { e.preventDefault(); });
-  wa.addEventListener("click", function (e) {
-    if (wa.getAttribute("aria-disabled") === "true") { e.preventDefault(); return; }
-    burst(e.clientX, e.clientY);
-  });
-  updateWa();
+  [inNama, inHadir, inPesan].forEach(function (el) { el.addEventListener("input", updateWa); });
+  document.getElementById("form").addEventListener("submit", function (e) { e.preventDefault(); });
+  wa.addEventListener("click", function (e) { if (wa.getAttribute("aria-disabled") === "true") e.preventDefault(); });
 
-  var salin = document.getElementById("salin");
-  salin.addEventListener("click", function () {
-    var done = function () { salin.textContent = "Tersalin"; setTimeout(function () { salin.textContent = "Salin nomor"; }, 1600); };
-    try { navigator.clipboard.writeText(CONFIG.waTampil).then(done, function () {}); } catch (err) {}
-  });
+  window.addEventListener("hashchange", setTamu);
+  setTamu(); updateWa();
 </script>
 
 </body></html>
