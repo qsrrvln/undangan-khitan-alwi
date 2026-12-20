@@ -244,7 +244,7 @@ footer .wrap { padding-block: 0; }
       <dl class="facts">
         <div class="fact"><dt>Hari</dt><dd><strong>Sabtu, 26 Desember 2026</strong></dd></div>
         <div class="fact"><dt>Waktu</dt><dd><strong>08.00 WIB sampai selesai</strong></dd></div>
-        <div class="fact"><dt>Tempat</dt><dd><strong>Kediaman Alwi</strong><span class="muted">Dsn. Pasir Kuya RT 03 RW 16, Desa Cipacing, Kecamatan Jatinangor, Kab. Sumedang</span><br><a class="btn ghost" style="margin-top:12px;padding:9px 20px;font-size:.92rem" id="peta" href="#" target="_blank" rel="noopener">Lihat Lokasi</a></dd></div>
+        <div class="fact"><dt>Tempat</dt><dd><strong>Kediaman Alwi</strong><span class="muted">Dsn. Pasir Kuya RT 03 RW 16, Desa Cipacing, Kecamatan Jatinangor, Kab. Sumedang</span><br><a class="btn ghost" style="margin-top:12px;padding:9px 20px;font-size:.92rem" id="peta" href="https://maps.app.goo.gl/u4ieHBwtYLf5EqAG7" target="_blank" rel="noopener">Lihat Lokasi</a></dd></div>
       </dl>
     </div>
   </section>
@@ -383,7 +383,7 @@ footer .wrap { padding-block: 0; }
     + "&dates=" + utc(CONFIG.mulai) + "/" + utc(CONFIG.selesai)
     + "&location=" + encodeURIComponent(CONFIG.tempat)
     + "&details=" + encodeURIComponent("Walimatul khitan " + CONFIG.anak);
-  $("peta").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.petaQuery);
+  // $("peta").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.petaQuery);
 
   // Hitung mundur
   var target = new Date(CONFIG.mulai).getTime();
